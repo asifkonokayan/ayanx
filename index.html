@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AYNX - Premium Fashion Store</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-[#0B1220] text-white">
+
+  <!-- NAVBAR -->
+
+  <nav class="bg-black/40 backdrop-blur-md fixed w-full z-50 border-b border-gray-800">
+
+    <div class="max-w-7xl mx-auto px-5">
+
+      <div class="flex justify-between items-center h-16">
+
+        <h1 class="text-3xl font-bold tracking-widest text-cyan-400">
+          AYNX
+        </h1>
+
+        <!-- Desktop Menu -->
+
+        <ul class="hidden md:flex gap-8 font-medium">
+
+          <li><a href="index.html" class="hover:text-cyan-400 duration-300">Home</a></li>
+
+          <li><a href="shop.html" class="hover:text-cyan-400 duration-300">Shop</a></li>
+
+          <li><a href="jerseys.html" class="hover:text-cyan-400 duration-300">Jerseys</a></li>
+
+          <li><a href="t-shirts.html" class="hover:text-cyan-400 duration-300">T-Shirts</a></li>
+
+          <li><a href="panjabi.html" class="hover:text-cyan-400 duration-300">Panjabi</a></li>
+
+          <li><a href="login.html" class="hover:text-cyan-400 duration-300">Login</a></li>
+
+        </ul>
+
+        <!-- Mobile Button -->
+
+        <button id="menuBtn" class="md:hidden text-3xl">
+          ☰
+        </button>
+
+      </div>
+
+    </div>
+
+    <!-- Mobile Menu -->
+
+    <div id="mobileMenu" class="hidden md:hidden bg-[#111827]">
+
+      <ul class="flex flex-col p-5 gap-5">
+
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="jerseys.html">Jerseys</a></li>
+        <li><a href="t-shirts.html">T-Shirts</a></li>
+        <li><a href="panjabi.html">Panjabi</a></li>
+        <li><a href="login.html">Login</a></li>
+
+      </ul>
+
+    </div>
+
+  </nav>
+
+  <!-- HERO SECTION -->
+
+  <section class="hero h-screen flex items-center">
+
+    <div class="max-w-7xl mx-auto px-5 grid md:grid-cols-2 gap-10 items-center">
+
+      <div>
+
+        <h1 class="text-5xl md:text-7xl font-black leading-tight">
+
+          PREMIUM <span class="text-cyan-400">FASHION</span>
+
+        </h1>
+
+        <p class="mt-6 text-gray-300 text-lg leading-8">
+
+          Discover premium jerseys, t-shirts, panjabi and streetwear collections only at AYNX.
+
+        </p>
+
+        <div class="mt-8 flex gap-5">
+
+          <button class="bg-cyan-400 text-black px-8 py-3 rounded-full font-bold hover:scale-105 duration-300">
+            Shop Now
+          </button>
+
+          <button class="border border-cyan-400 px-8 py-3 rounded-full hover:bg-cyan-400 hover:text-black duration-300">
+            Explore
+          </button>
+
+        </div>
+
+      </div>
+
+      <div>
+
+        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab"
+          class="rounded-3xl shadow-2xl hero-img">
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- CATEGORIES -->
+
+  <section class="py-20">
+
+    <div class="max-w-7xl mx-auto px-5">
+
+      <div class="text-center mb-14">
+
+        <h2 class="text-4xl font-bold">
+          Categories
+        </h2>
+
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+
+        <div class="category-card">
+          <h3>Jerseys</h3>
+        </div>
+
+        <div class="category-card">
+          <h3>T-Shirts</h3>
+        </div>
+
+        <div class="category-card">
+          <h3>Panjabi</h3>
+        </div>
+
+        <div class="category-card">
+          <h3>Pants</h3>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- PRODUCTS -->
+
+  <section class="pb-20">
+
+    <div class="max-w-7xl mx-auto px-5">
+
+      <div class="flex justify-between items-center mb-10">
+
+        <h2 class="text-4xl font-bold">
+          Trending Products
+        </h2>
+
+        <button class="text-cyan-400">
+          View All
+        </button>
+
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+        <!-- PRODUCT -->
+
+        <div class="product-card">
+
+          <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f">
+
+          <div class="p-5">
+
+            <h3 class="text-xl font-bold">
+              Football Jersey
+            </h3>
+
+            <p class="text-gray-400 mt-2">
+              Premium Quality
+            </p>
+
+            <div class="flex justify-between items-center mt-5">
+
+              <span class="text-cyan-400 text-xl font-bold">
+                ৳1200
+              </span>
+
+              <button class="cart-btn">
+                Add
+              </button>
+
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- PRODUCT -->
+
+        <div class="product-card">
+
+          <img src="https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb">
+
+          <div class="p-5">
+
+            <h3 class="text-xl font-bold">
+              Black T-Shirt
+            </h3>
+
+            <p class="text-gray-400 mt-2">
+              Streetwear Style
+            </p>
+
+            <div class="flex justify-between items-center mt-5">
+
+              <span class="text-cyan-400 text-xl font-bold">
+                ৳850
+              </span>
+
+              <button class="cart-btn">
+                Add
+              </button>
+
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- PRODUCT -->
+
+        <div class="product-card">
+
+          <img src="https://images.unsplash.com/photo-1523398002811-999ca8dec234">
+
+          <div class="p-5">
+
+            <h3 class="text-xl font-bold">
+              Premium Panjabi
+            </h3>
+
+            <p class="text-gray-400 mt-2">
+              Luxury Collection
+            </p>
+
+            <div class="flex justify-between items-center mt-5">
+
+              <span class="text-cyan-400 text-xl font-bold">
+                ৳2200
+              </span>
+
+              <button class="cart-btn">
+                Add
+              </button>
+
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- PRODUCT -->
+
+        <div class="product-card">
+
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff">
+
+          <div class="p-5">
+
+            <h3 class="text-xl font-bold">
+              Stylish Pants
+            </h3>
+
+            <p class="text-gray-400 mt-2">
+              Modern Fit
+            </p>
+
+            <div class="flex justify-between items-center mt-5">
+
+              <span class="text-cyan-400 text-xl font-bold">
+                ৳1500
+              </span>
+
+              <button class="cart-btn">
+                Add
+              </button>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer class="bg-black py-10">
+
+    <div class="max-w-7xl mx-auto px-5 grid md:grid-cols-3 gap-10">
+
+      <div>
+
+        <h1 class="text-3xl font-black text-cyan-400">
+          AYNX
+        </h1>
+
+        <p class="mt-4 text-gray-400 leading-7">
+          Premium fashion and sportswear brand.
+        </p>
+
+      </div>
+
+      <div>
+
+        <h3 class="text-xl font-bold mb-4">
+          Quick Links
+        </h3>
+
+        <ul class="space-y-3 text-gray-400">
+
+          <li>Home</li>
+          <li>Shop</li>
+          <li>Login</li>
+          <li>Contact</li>
+
+        </ul>
+
+      </div>
+
+      <div>
+
+        <h3 class="text-xl font-bold mb-4">
+          Newsletter
+        </h3>
+
+        <input type="email"
+          placeholder="Enter Email"
+          class="w-full p-3 rounded-xl bg-[#1E293B] outline-none">
+
+        <button class="bg-cyan-400 text-black mt-4 px-6 py-3 rounded-xl font-bold w-full">
+          Subscribe
+        </button>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+  <script src="app.js"></script>
+
+</body>
+</html>
